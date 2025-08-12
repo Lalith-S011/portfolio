@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lalith S</title>
+  <meta name="description" content="Portfolio of Lalith S — MCA student, Flutter & Java developer" />
+  <style>
+    :root{--bg:#ffffff;--card:#f8fafc;--muted:#64748b;--accent:#2563eb;--glass:rgba(37,99,235,0.05)}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#1e293b;line-height:1.5}
+    .container{max-width:980px;margin:36px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{
+      width:140px;
+      height:140px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--accent),#60a5fa);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    }
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:50%;
+    }
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .links{margin-left:auto;display:flex;gap:12px}
+    .badge{padding:8px 12px;border-radius:10px;background:var(--glass);color:var(--accent);font-size:0.9rem;text-decoration:none}
+
+    section.card{background:var(--card);border-radius:14px;padding:18px;margin-top:18px;box-shadow:0 10px 25px rgba(37,99,235,0.12), 0 4px 10px rgba(37,99,235,0.08);transition:transform 0.2s ease, box-shadow 0.2s ease;}
+    section.card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(37,99,235,0.18), 0 6px 12px rgba(37,99,235,0.12)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .links{display:none}}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{background:rgba(37,99,235,0.08);padding:8px 10px;border-radius:999px;color:var(--accent);font-size:0.9rem}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media (max-width:700px){.projects{grid-template-columns:1fr}}
+    .proj{padding:12px;border-radius:12px;background:rgba(37,99,235,0.04);box-shadow:0 2px 6px rgba(37,99,235,0.12)}
+    .proj h4{margin:0 0 6px}
+    .meta{font-size:0.85rem;color:var(--muted)}
+
+    footer{margin-top:22px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:0.9rem}
+
+    .contact-card{display:flex;flex-direction:column;gap:10px}
+    .contact-card a{color:inherit;text-decoration:none}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:white;font-weight:600;text-decoration:none;box-shadow:0 4px 15px rgba(37,99,235,0.18)}
+
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .edu{display:flex;flex-direction:column;gap:8px}
+
+    .small{font-size:0.9rem;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">
+        <img src="canva profile.jpg" alt="Profile Photo">
+      </div>
+      <div>
+        <h1>LALITH S <span class="small">• MCA Student</span></h1>
+        <p class="lead">Chennai • lalithsaravanan17@gmail.com • 9361911043</p>
+        <p class="small">LinkedIn: <a href="https://www.linkedin.com/in/lalith-s-17may2004" target="_blank" style="color:var(--accent)">/lalith-s-17may2004</a> • GitHub: <a href="https://github.com/Lalith-S011" target="_blank" style="color:var(--accent)">/Lalith-S011</a></p>
+      </div>
+      <div class="links">
+        <a class="badge" href="#projects">Projects</a>
+        <a class="badge" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card" id="about">
+          <div class="section-title"><h3>Executive Summary</h3></div>
+          <p>Motivated and technically skilled Computer Science graduate pursuing MCA at Saveetha Institute of Medical and Technical Sciences. Hands-on experience with <strong>Java, Flutter, and Android Studio</strong>. Skilled in UI design, backend integration and building reliable user-friendly applications. Quick learner and team player.</p>
+        </section>
+
+        <section class="card" id="projects">
+          <div class="section-title"><h3>Selected Projects</h3></div>
+          <div class="projects">
+            <article class="proj">
+              <h4>Legal Advice & Recommendation</h4>
+              <div class="meta">Nov 2023 – Jan 2024 • Flutter, PHP, Postman</div>
+              <p>Mobile app that provides legal advice and recommendations based on user input. Flutter front-end with PHP backend API and Postman-tested endpoints.</p>
+            </article>
+
+            <article class="proj">
+              <h4>Darknet Classification (Hybrid Ensemble)</h4>
+              <div class="meta">Jan 2024 – Mar 2024 • ML, HTML, CSS, PHP</div>
+              <p>Built a classification pipeline using hybrid ensemble learning to analyze darknet datasets and present summarized results through a Web UI.</p>
+            </article>
+
+            <article class="proj">
+              <h4>Library Management System</h4>
+              <div class="meta">Oct 2020 – Dec 2020 • Java, NetBeans</div>
+              <p>A desktop library management system using file handling for data persistence with user interfaces for managing books, users and transactions.</p>
+            </article>
+
+            <article class="proj">
+              <h4>Online Grocery (Static Site)</h4>
+              <div class="meta">Oct 2019 – Nov 2019 • HTML, CSS</div>
+              <p>Static website prototype with interactive UI and cookie-based session personalization for a grocery storefront experience.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="education">
+          <div class="section-title"><h3>Education</h3></div>
+          <div class="edu">
+            <div>
+              <strong>Saveetha Institute of Medical and Technical Sciences</strong><br>
+              Masters of Computer Applications • Aug 2024 – Present • <span class="small">GPA: 8.20/10.0</span>
+            </div>
+            <div>
+              <strong>Vellore Institute of Technology</strong><br>
+              Bachelor of Computer Applications • May 2021 – May 2024 • <span class="small">GPA: 7.62/10.0</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="certificates">
+          <div class="section-title"><h3>Certificates</h3></div>
+          <ul>
+            <li>Oracle Cloud Infrastructure — OCI fundamentals</li>
+            <li>Full Stack Development — Front-end & Back-end with HTML, CSS, Java, PHP</li>
+          </ul>
+        </section>
+
+      </main>
+
+      <aside>
+        <section class="card contact-card" id="contact">
+          <div>
+            <h3>Contact</h3>
+            <p class="small">I'm open to internships and collaborative projects. Reach out for full project links, code samples, or to schedule a call.</p>
+          </div>
+          <div>
+            <a class="btn" href="mailto:lalithsaravanan17@gmail.com">Email Me</a>
+          </div>
+          <div style="margin-top:6px">
+            <div class="small"><strong>Location</strong><br>Chennai, India</div>
+            <div class="small" style="margin-top:8px"><strong>Skills</strong></div>
+            <div class="skills" style="margin-top:6px">
+              <span class="pill">Java</span><span class="pill">Flutter</span><span class="pill">Android Studio</span><span class="pill">PHP</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Unity</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Quick Links</h3>
+          <p class="small"><a href="https://github.com/Lalith-S011" target="_blank">GitHub</a><br>
+          <a href="https://www.linkedin.com/in/lalith-s-17may2004" target="_blank">LinkedIn</a><br>
+          <a href="#projects">Projects</a></p>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <div>© <span id="year"></span> Lalith S</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
